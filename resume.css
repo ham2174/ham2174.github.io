@@ -1,0 +1,145 @@
+/* 이력서 */
+.resume .summary{flex:1;min-width:0}
+.resume .intro{margin:0;text-wrap:balance;font-weight:600;letter-spacing:-.025em}
+.resume .skills dl{display:grid;gap:13px;min-width:0}
+.resume .skills dt{font-size:13px;line-height:1.4;font-weight:650}
+.resume .skills dd{font-size:clamp(13.5px,1.15vw,15px);line-height:1.6;font-weight:470}
+.resume .skills dd span{display:block}
+.resume .who b{font-weight:500}
+.resume .who span{white-space:nowrap}
+.resume .work-list {
+  list-style:none;margin:0;padding:0;line-height:1.56;
+  font-size:16px;font-weight:440;color:var(--body);letter-spacing:-.022em
+}
+.work-list li{position:relative;padding-left:14px}
+.work-list li::before{content:"";position:absolute;left:1px;top:.69em;border-radius:50%;width:4px;height:4px;background:var(--green)}
+.work-list li+li{margin-top:8px}
+.resume .work-list strong{color:#133f40;font-weight:670;margin:0;display:inline}
+.resume .memo .p-head{margin-bottom:12px;gap:4px 12px;padding:0}
+.resume .memo h3{font-size:22px;color:var(--sea)}
+.resume .memo .p-head>span{color:#385c58}
+.resume .continued-title{display:none}
+/* 본문과 성과가 하나의 문장으로 이어지도록 같은 줄 흐름을 사용한다. */
+.resume .work-list li,.resume .work-list.single{white-space:normal;text-wrap:pretty}
+.resume .work-list.single{margin:0;padding:0;font-size:16px;line-height:1.56}
+.resume .main-projects .project~.project{border-top:1px solid var(--rule)}
+@media screen{
+ .resume-shell{background:linear-gradient(to right,var(--sea) 0,var(--sea) clamp(320px,31vw,455px),transparent clamp(320px,31vw,455px))}
+ .resume .intro{margin-top:14px;color:var(--bright);font-size:clamp(16px,1.47vw,20px);line-height:1.5}
+ .resume .bio{margin-bottom:28px}
+ .resume .skills{display:block;margin-top:26px;padding-top:20px}
+ .resume .skills h2{font-size:16px;font-weight:700;margin-bottom:14px;color:var(--bright)}
+ .resume .skills dt{color:#acded1;margin-bottom:2px}
+ .resume .project{padding-block:25px;cursor:pointer}
+ .resume .project .thumb{width:clamp(68px,6vw,92px);margin-top:4px}
+ .resume .jump{top:28px}
+ .resume .case-link::after{content:"";position:absolute;z-index:1;right:0;top:11px;height:45px;width:42px}
+ .resume .case-link:focus-visible{outline-offset:5px;border-radius:3px}
+ .resume .case-link:focus-visible::after{outline:2px solid #d97e12;border-radius:9px}
+ .resume .project .work-list{cursor:text}
+ .resume .who{row-gap:6px;margin-bottom:13px}
+ .resume .project:has(.published a:hover) h3{color:var(--ink)}
+ .resume .project:has(.published a:hover) .jump svg{transform:none}
+ .resume .memo{margin-top:5px}
+ .resume footer{padding-bottom:8px;margin-top:38px}
+}
+@media screen and (min-width:851px){
+ .resume .project{gap:clamp(17px,1.55vw,24px)}
+ .resume main{padding-top:33px}
+ .resume .bio .avatar{margin-bottom:22px}
+}
+@media screen and (min-width:851px) and (max-width:1080px){
+ .resume .project .thumb{width:70px}
+ .resume .project{gap:17px}
+ .resume .who{font-size:13px;column-gap:9px}
+ .resume .who span::before{margin-right:9px}
+ .resume .work-list,.resume .work-list.single{font-size:15.5px}
+}
+@media screen and (max-width:1050px){
+ .resume-shell{background:linear-gradient(to right,var(--sea) 292px,transparent 292px)}
+}
+@media screen and (min-width:851px) and (max-width:975px),screen and (min-width:601px) and (max-width:655px){
+ .resume .published{flex-basis:100%}
+ .resume .who .published:before{display:none}
+}
+@media screen and (max-height:810px) and (min-width:851px){
+ .resume .intro{margin-top:10px}
+ .resume .bio{margin-bottom:20px}
+ .resume .bio .avatar{width:84px;margin-bottom:18px;border-radius:18px}
+ .resume .skills{margin-top:20px;padding-top:15px}
+ .resume .skills dl{gap:10px}
+}
+@media screen and (max-height:700px) and (min-width:851px){
+ .resume .bio .avatar{width:70px;border-radius:16px;margin-bottom:14px}
+ .resume .bio h1{font-size:32px}
+}
+@media screen and (max-width:850px){
+ .resume-shell{background:none}
+ .resume .bio{margin-bottom:20px}
+ .resume .intro{margin-top:6px;font-size:17px}
+ .resume .skills{margin-top:16px;padding-top:13px}
+ .resume .skills h2{font-size:14px;margin-bottom:10px}
+ .resume .skills dl{gap:6px}
+ .resume .skills dl>div{display:grid;grid-template-columns:58px 1fr;gap:9px;align-items:baseline}
+ .resume .skills dt{margin:0}
+ .resume .skills dd{font-size:14px;line-height:1.52}
+ .resume .skills dd span{display:block}
+}
+@media screen and (max-width:600px){
+ .resume .intro{font-size:clamp(14px,4vw,16px);line-height:1.45}
+ .resume .bio{margin-bottom:17px}
+ .resume .contacts a{min-height:24px}
+ .resume .skills dd{font-size:13px}
+ .resume .skills dd span{display:block;margin-right:0}
+ .resume .skills dt{font-size:12px}
+ .resume .skills dl>div{display:block}
+ .resume .skills dt{margin-bottom:3px}
+ .resume .skills h2{margin-bottom:7px}
+ .resume .project .thumb{width:54px;margin-top:0}
+ .resume .work-list,.resume .work-list.single{font-size:15.5px;line-height:1.62}
+ .resume .work-list li+li{margin-top:10px}
+ .resume .jump{top:23px}
+ .resume .who{margin-bottom:16px;row-gap:4px}
+ .resume .who b{font-size:12.5px}
+ .resume .published{flex-basis:100%}
+ .resume .who .published:before{display:none}
+ .resume .memo h3{font-size:20px}
+ .resume .memo .p-head>span{font-size:13.5px;flex-basis:100%}
+}
+@media screen and (max-width:376px){
+ .resume .who span{flex-basis:100%}
+ .resume .who span:before{display:none}
+ .resume .skills dd{font-size:12.5px}
+}
+@media print{
+ @page{size:A4;margin:14mm 15mm 17mm;
+   @bottom-left{content:"함건형   /   Android 개발자";font:500 9pt Pretendard,sans-serif;color:#4f6868}
+   @bottom-right{content:counter(page) " / " counter(pages);font:600 9pt Pretendard,sans-serif;color:#4f6868}
+ }
+ .resume .bio{margin-bottom:16px}
+ .resume .intro{font-size:11.5pt;line-height:1.4;margin-top:5px;color:var(--green)}
+ .resume .bio .avatar{width:60px}
+ .resume .skills{display:flex;align-items:baseline;gap:16px;border-block:1px solid var(--rule);padding:11px 0}
+ .resume .skills h2{font-size:11pt;flex:none}
+ .resume .skills dl>div{display:flex;align-items:baseline;gap:12px}
+ .resume .skills dt{color:var(--ink);font-size:10.2pt}
+ .resume .skills dd{font-size:9.8pt;line-height:1.5}
+ .resume .skills dd span{display:inline}
+ .resume .skills dd span+span{border-left:1px solid #bdd3ce;padding-left:10px;margin-left:8px}
+ .resume main{padding-top:18px}
+ .resume main h2{font-size:15pt;padding-bottom:8px;break-after:avoid}
+ .resume .project{padding:17px 0;gap:13px}
+ .resume .project .thumb{width:48px}
+ .resume .p-head h3{font-size:14.5pt}
+ .resume .who{margin:3px 0 8px;font-size:9.6pt;line-height:1.4}
+ .resume .work-list,.resume .work-list.single{font-size:10.4pt;line-height:1.55}
+ .resume .work-list li{padding-left:11px}
+ .resume .work-list li+li{margin-top:8px}
+ .resume .work-list li:before{width:3.4px;height:3.4px;left:0;top:.65em}
+ .resume .continued-title{display:block;break-before:page;border-top:4px solid var(--sea);padding-top:16px}
+ .resume .main-projects .continued-title+.project{border-top:none}
+ .resume .extra{margin-top:9px}
+ .resume .memo{padding:14px 18px;break-inside:avoid;margin-top:4px}
+ .resume .memo h3{font-size:13.5pt}
+ .resume .memo .p-head{margin-bottom:8px}
+}
