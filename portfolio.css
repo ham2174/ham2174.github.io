@@ -381,7 +381,7 @@
  .step p+p{margin-top:5px}
  .portfolio .chaptertitle .who{margin-top:2px}
  .portfolio .case figure{margin:12px 0}
- .chaptertitle,.group,.about,.exp-head,.exp>h5,.sub>h6,.exp-lead,.step:has(+figure){break-after:avoid}
+ .opensource h2,.chaptertitle,.group,.about,.exp-head,.exp>h5,.sub>h6,.exp-lead,.step:has(+figure){break-after:avoid}
  .step:has(.steps){break-inside:auto}
  .case p,.steps li,.step:not(:has(.steps)),.about,.scope,.portfolio figure table,.background{break-inside:avoid}
  .group{margin-bottom:12px}
@@ -403,7 +403,7 @@
  .board{padding:12px;border-radius:11px}.sheet{padding:10px 14px 7px}.portfolio .case .board .bar{font-size:9.4pt}.board .bar b{font-size:10.4pt}.board ol{margin:8px 0}.board li{padding-top:5px;border-top-width:4px;font-size:9.8pt}.board small{font-size:8.6pt}.board dl div{padding:4px 0}.board dt{font-size:9.2pt}.portfolio .case .board dd{font-size:9.6pt}
  .steps{gap:5px}.step p+.steps{margin-top:6px}.steps li{padding-left:22px}.steps li:before{width:15px;height:15px;line-height:15px;font-size:8pt;top:2px}
  .steps strong{display:inline;margin-right:7px}
- .compare{margin:10px 0}.portfolio .compare tbody th{width:23%}.portfolio .files tbody th{width:33%;font-size:8.6pt}
+ .compare{margin:10px 0}.portfolio .compare tbody th{width:23%}.boxes thead th:first-child{width:21%}.boxes thead th:nth-child(2){width:47%}.portfolio .boxes tbody :is(th,td){padding-block:2.5px}.portfolio .case .boxes{margin:8px 0}.portfolio .checks tbody th{width:18%}.checks tbody td:last-child{width:54%}.portfolio .files tbody th{width:33%;font-size:8.6pt}
  .harness svg{max-height:none;width:94%}
  .portfolio .nest{padding:11px;border-radius:11px}.nest .box{padding:6px 10px 9px;border-radius:9px}.portfolio .case .nest p{margin-bottom:5px}.nest b{font-size:10pt}.nest small{font-size:8.8pt}.nest li{font-size:9.4pt;min-height:34px;padding:4px}
  .portfolio .shots{padding:14px}.portfolio .case .shots li p{font-size:9pt;margin-top:6px}.shots li strong{font-size:9.8pt}.shots ol{margin-top:12px}
