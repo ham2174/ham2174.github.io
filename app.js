@@ -1,4 +1,11 @@
 (() => {
+  // 웹에서는 주소에 .html을 보이지 않는다. 내려받은 파일을 열 때는 파일 이름이 필요해 그대로 둔다.
+  if (location.protocol !== 'file:') {
+    for (const link of document.querySelectorAll('a[href^="resume.html"], a[href^="portfolio.html"]'))
+      link.setAttribute('href', link.getAttribute('href').replace('.html', ''));
+    if (location.pathname.endsWith('.html'))
+      history.replaceState(history.state, '', location.pathname.slice(0, -5) + location.search + location.hash);
+  }
   for (const project of document.querySelectorAll('.resume .project')) {
     const link = project.querySelector('.case-link');
     project.addEventListener('click', e => {
